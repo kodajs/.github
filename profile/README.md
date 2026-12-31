@@ -23,6 +23,6 @@
 
 | Repository | Description |
 | :--- | :--- |
-| [**kodajs/kodajs**](https://github.com/kodajs/kodajs) | Entrypoint meta-repo uniting all KodaJS submodules |
+| [**kodajs/core**](https://github.com/kodajs/core) | Core Koda Zenith repository |
 | [**kodajs/kodajs.github.io**](https://github.com/kodajs/kodajs.github.io) | Official documentation and landing page ([kodajs.github.io](https://kodajs.github.io)) |
-| [**sandikodev/koda**](https://github.com/sandikodev/koda) | Core Koda repository |
+| [**kodajs/kodajs**](https://github.com/kodajs/kodajs) | Entrypoint meta-repo uniting all KodaJS submodules |

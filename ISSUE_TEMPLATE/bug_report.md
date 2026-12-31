@@ -10,9 +10,7 @@ assignees: ""
 A clear and concise description of what the bug is.
 
 ## Repository / Area
-- [ ] `koda`
-- [ ] `zenith`
-- [ ] `koda-zenith`
+- [ ] `koda` (`kodajs/core`)
 - [ ] `kodajs.github.io`
 - [ ] Other
 
